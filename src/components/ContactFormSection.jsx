@@ -10,6 +10,11 @@ const socialLinks = [
     alt: "Instagram",
   },
   {
+    href: "https://www.facebook.com/profile.php?id=61597622219120",
+    icon: "/img/facebook.webp",
+    alt: "Facebook",
+  },
+  {
     href: "https://www.tiktok.com/@el.webo.dev",
     icon: "/img/tiktok.webp",
     alt: "TikTok",
