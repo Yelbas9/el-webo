@@ -105,8 +105,24 @@ const ContactFormSection = () => {
               className="font-semibold text-[var(--yellow)] underline underline-offset-4 hover:text-white transition-colors"
             >
               elwebo.dev@gmail.com
+            </a>{" "}
+            ou par téléphone au{" "}
+            <a
+              href="tel:+33768965347"
+              className="font-semibold whitespace-nowrap text-[var(--yellow)] underline underline-offset-4 hover:text-white transition-colors"
+            >
+              07 68 96 53 47
             </a>
             .
+            <br />
+            <a
+              href="https://g.page/r/CSbKVnFaLXDMEBM"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[var(--yellow)] underline underline-offset-4 hover:text-white transition-colors"
+            >
+              Voir ma fiche et mes avis Google
+            </a>
           </p>
           <nav
             aria-label="Réseaux sociaux"
