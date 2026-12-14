@@ -136,7 +136,7 @@ notifications par e-mail.
 
 Par ordre d'impact :
 
-- [x] ~~Tarifs site vitrine (400 €) et boutique (800 €)~~ — faits.
+- [x] ~~Tarifs site vitrine (300 €) et boutique (700 €)~~ — faits.
       Reste la formule « Application », volontairement sur devis
       (`src/data/offers.js`).
 - [ ] **Résultats clients** — `src/data/projects.js`, champ `results` :

@@ -19,8 +19,8 @@ const Home = ({ onContactClick }) => {
   return (
     <div className="w-full min-h-screen bg-[#F7F5F2] flex flex-col">
       <Seo
-        title="Création de site internet sur mesure dès 400 € | El Webo"
-        description="Création de site internet sur mesure en React : site vitrine dès 400 € en ligne sous 72 h, boutique dès 800 €. Devis gratuit, sans abonnement."
+        title="Création de site internet sur mesure dès 300 € | El Webo"
+        description="Création de site internet sur mesure en React : site vitrine dès 300 € en ligne sous 72 h, boutique dès 700 €. Devis gratuit, sans abonnement."
         path="/"
       />
 

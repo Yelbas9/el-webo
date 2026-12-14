@@ -71,7 +71,7 @@ const Tarifs = ({ onContactClick }) => {
     <div className="w-full bg-[#F7F5F2]">
       <Seo
         title="Tarifs – création de site web sur mesure | El Webo"
-        description="Combien coûte un site internet ? Site vitrine dès 400 € en ligne sous 72 h, boutique dès 800 €, application sur devis. Devis gratuit et détaillé."
+        description="Combien coûte un site internet ? Site vitrine dès 300 € en ligne sous 72 h, boutique dès 700 €, application sur devis. Devis gratuit et détaillé."
         path="/tarifs"
         breadcrumb="Tarifs"
         jsonLd={jsonLd}

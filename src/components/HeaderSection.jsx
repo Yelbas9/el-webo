@@ -54,7 +54,7 @@ const HeaderSection = ({ onContactClick }) => {
                 "linear-gradient(transparent 64%, var(--yellow) 64%)",
             }}
           >
-            en&nbsp;ligne sous 72&nbsp;h dès 400&nbsp;€
+            en&nbsp;ligne sous 72&nbsp;h dès 300&nbsp;€
           </span>
         </h1>
         <p
@@ -100,7 +100,7 @@ const HeaderSection = ({ onContactClick }) => {
             className="lift inline-flex items-center justify-center gap-2 rounded-[20px] border-2 border-[#1c1c1c] px-7 py-4 xl:px-8 xl:py-5 font-bold text-[#1c1c1c] text-[17px] xl:text-[19px] leading-none hover:bg-[#1c1c1c] hover:text-white cursor-pointer"
             style={{ minHeight: "48px" }}
           >
-            Voir les tarifs dès 400&nbsp;€
+            Voir les tarifs dès 300&nbsp;€
             <span aria-hidden="true">&darr;</span>
           </button>
         </div>

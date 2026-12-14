@@ -1,7 +1,7 @@
 // Formules proposées.
 //
 // `price` à null => la carte affiche « Sur devis ».
-// Un montant (ex. price: 400) affiche « À partir de 400 € ».
+// Un montant (ex. price: 300) affiche « À partir de 300 € ».
 // `delivery` : le délai annoncé sur la carte et dans le héros. C'est un
 // engagement commercial — ne l'allonge ni ne le raccourcis sans être sûr
 // de le tenir même en période chargée.
@@ -16,7 +16,7 @@ export const offers = [
     projectType: "Site vitrine",
     tagline: "Pour présenter votre activité et recevoir des demandes de devis.",
     delivery: "En ligne sous 72 h",
-    price: 400,
+    price: 300,
     highlight: false,
     features: [
       "Design sur mesure, sans template",
@@ -33,7 +33,7 @@ export const offers = [
     projectType: "Boutique en ligne",
     tagline: "Pour vendre vos produits, sans commission sur vos ventes.",
     delivery: "En ligne en 1 à 2 semaines",
-    price: 800,
+    price: 700,
     highlight: true,
     features: [
       "Tout ce que contient le site vitrine",

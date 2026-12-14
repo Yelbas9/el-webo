@@ -4,7 +4,7 @@
 export const faqItems = [
   {
     q: "Combien coûte un site avec El Webo ?",
-    a: "Un site vitrine démarre à 400 €, une boutique en ligne à 800 €, et une application est chiffrée sur mesure. Chaque projet reste devisé au cas par cas, parce qu'un site de cinq pages et une boutique de trois cents produits n'ont rien à voir. Après notre premier échange, vous recevez un devis détaillé ligne par ligne, sans engagement. Le montant annoncé est celui que vous payez : pas de surprise en cours de route.",
+    a: "Un site vitrine démarre à 300 €, une boutique en ligne à 700 €, et une application est chiffrée sur mesure. Chaque projet reste devisé au cas par cas, parce qu'un site de cinq pages et une boutique de trois cents produits n'ont rien à voir. Après notre premier échange, vous recevez un devis détaillé ligne par ligne, sans engagement. Le montant annoncé est celui que vous payez : pas de surprise en cours de route.",
   },
   {
     q: "Combien de temps faut-il pour créer mon site ?",
